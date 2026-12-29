@@ -1,0 +1,37 @@
+{
+  "owner": "Chef",
+  "version": 1,
+  "mode": "synthetic",
+  "send": [
+    {
+      "from": "Chef",
+      "to": "fh-001-personal-chef-service",
+      "event": "recipe",
+      "payload": {
+        "version": "demo-r1",
+        "ingredients": [
+          "rice",
+          "beans"
+        ],
+        "checklist": [
+          "review exclusions",
+          "portion"
+        ],
+        "servings": 2
+      }
+    }
+  ],
+  "receive": [
+    {
+      "from": "fh-015-ai-nutrition-planner",
+      "to": "Chef",
+      "event": "brief",
+      "payload": {
+        "servings": 2,
+        "exclude": [
+          "peanut"
+        ]
+      }
+    }
+  ]
+}
