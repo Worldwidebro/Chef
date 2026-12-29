@@ -33,3 +33,9 @@ This repository is a proposed provider in the Worldwidebro ecosystem. Confirm th
 | Receive from Grower | available ingredients by season and lot | Proposed |
 
 **Verification gap.** Each row describes a separate candidate exchange. Before enabling it, confirm the owner and interface, then trace a synthetic work ID through both sides. Require one matching receipt on replay. If the receipt is missing, mark the task blocked and return it to the sender for review. Keep private payloads out of Git.
+
+## Nutrition handoffs
+
+Match the serving count and check exclusions before returning a versioned recipe and checklist to the selected personal chef. Unknown ingredients require review.
+
+[Local synthetic examples](contracts/nutrition.v1.json) · [Offline check](https://github.com/Worldwidebro/connections/blob/main/tools/check_nutrition.py) · Proposed only. Use fictional data. No live exchange is enabled by these examples.
